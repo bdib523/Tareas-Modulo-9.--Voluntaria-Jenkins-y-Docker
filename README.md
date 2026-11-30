@@ -123,8 +123,3 @@ docker start jenkins      # Volver a arrancarlo
 docker rm -f jenkins      # Eliminar el contenedor (los datos siguen en el volumen)
 ```
 
-## Tecnologías
-
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white)
